@@ -1,0 +1,11 @@
+# Pinned to the versions tested on 2026-11-22 (unpinned matplotlib once broke
+# Tornado Visibility mid-season). Upgrade deliberately, then re-test.
+herbie-data==2026.10.0
+cfgrib==0.9.15.1
+eccodes==2.50.1
+xarray==2026.9.0
+pandas==3.1.1
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+cartopy==0.26.0
